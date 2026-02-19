@@ -10,7 +10,7 @@ from flask import Flask
 from threading import Thread
 
 # --- ТАНЗИМОТ ---
-TOKEN = '8220221733:AAGnz5WWdN22azof8s0Yy9aywv7KVl3_DbM'
+TOKEN = '8126192450:AAHjRkWshwnvbKXU5saAF_ChNU6X4JVC6aU'
 GEMINI_KEY = 'AIzaSyBMtb30V4UkMw_XbDyytHdthDGic7AWP_8' 
 bot = telebot.TeleBot(TOKEN)
 app = Flask('')
